@@ -1,0 +1,4 @@
+Contact: https://github.com/elalamiz605-tech/elalamiz605-tech.github.io/security/advisories/new
+Expires: 2027-12-31T23:00:00.000Z
+Preferred-Languages: en, fr, es
+Canonical: https://elalamiz605-tech.github.io/.well-known/security.txt
