@@ -4,6 +4,10 @@ Personal portfolio of **Ziad El Alami**, full-stack developer working remotely w
 
 🌐 **Live site:** https://elalamiz605-tech.github.io
 
+[![Portfolio home page](docs/screenshots/home.jpg)](https://elalamiz605-tech.github.io)
+
+<p align="center"><img src="docs/screenshots/mobile.jpg" alt="Portfolio on a phone" width="280"></p>
+
 ## Features
 
 - One-page responsive layout: hero, services, projects, contact
